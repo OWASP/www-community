@@ -1111,7 +1111,7 @@ OWASP Nettacker project is created to automate information gathering, vulnerabil
 * [Ali Razmjoo](mailto:ali.razmjoo@owasp.org)
 * [Dhiren Serai](mailto:dhirensr@gmail.com)
 
-### Security Knowledge Framework (SKF)
+### [Security Knowledge Framework (SKF)](https://www.securityknowledgeframework.org/)
 
 ![Preferred for "Medium" GSoC 2022 project](https://img.shields.io/badge/medium%20size%20(~175h)-preferred-green)
 ![Possible for "Large" GSoC 2022 project](https://img.shields.io/badge/large%20size%20(~350h)-possible-yellow)

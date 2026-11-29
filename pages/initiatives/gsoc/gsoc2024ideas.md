@@ -349,7 +349,7 @@ These need to be implemented and expanded from what is available in version 1.x;
 
 ##### Getting Started
 
-- Browse the documentation to see if Threat Dragon is for you
+- Browse the [documentation](https://www.threatdragon.com/docs/) to see if Threat Dragon is for you
 - Join OWASP Slack and contact the Threat Dragon community on channel [#project-threat-dragon](https://app.slack.com/client/T04T40NHX/CURE8PQ68)
 - Refer to the Threat Dragon [contributing guidelines](https://github.com/OWASP/threat-dragon/blob/main/contributing.md)
 
