@@ -388,6 +388,7 @@ cookie.
 - [CERT “Understanding Malicious Content Mitigation](http://www.cert.org/tech_tips/malicious_code_mitigation.html)
 - [Understanding the cause and effect of CSS Vulnerabilities](http://www.technicalinfo.net/papers/CSS.html)
 - [XSSed](http://www.xssed.com) - Cross-Site Scripting (XSS) Information and Mirror Archive of Vulnerable Websites
+- HackITA: [XSS (Cross-Site Scripting): Exploits, Payloads and Bypasses](https://en.hackita.it/articoli/xss/) — an independent practical guide covering reflected, stored, DOM-based, and blind XSS testing.
 
 [Category:Injection](https://owasp.org/www-community/Injection_Flaws)
 [Category:OWASP Top Ten Project](https://owasp.org/projects/top-ten)
