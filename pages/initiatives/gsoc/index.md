@@ -14,11 +14,13 @@ history of both organizations/projects.
 
 ## Current
 
-- [GSoC 2026](gsoc2026)
-  - [GSoC 2026 Ideas](gsoc2026ideas)
+- [GSoC 2027](gsoc2027)
+  - [GSoC 2027 Ideas](gsoc2027ideas)
 
 ## History
 
+- [GSoC 2026](gsoc2026)
+  - [GSoC 2026 Ideas](gsoc2026ideas)
 - [GSoC 2025](gsoc2025)
   - [GSoC 2025 Ideas](gsoc2025ideas)
 - [GSoC 2024](gsoc2024)
@@ -48,4 +50,3 @@ history of both organizations/projects.
     - [GSoC 2013 - Zap SAML Support Progress Updates](gsoc2013zapsaml)
 - GSoC 2012
   - [GSoC 2012 Ideas](gsoc2012ideas)
-
