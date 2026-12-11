@@ -120,7 +120,7 @@ OWASP Precogly is an open-source threat modeling platform that aims to accelerat
 #### Mentors
 
 - Sonu Kapoor ([@sonukapoor](https://github.com/sonukapoor)), project leader
-- TBD
+- Vian Mangal ([@vianmangal](https://github.com/vianmangal))
 
 ### OWASP CVE Lite CLI: interactive dependency graph in the HTML report
 
@@ -149,5 +149,5 @@ The CVE Lite CLI HTML report already lists every finding with its dependency pat
 #### Mentors
 
 - Sonu Kapoor ([@sonukapoor](https://github.com/sonukapoor)), project leader
-- TBD
+- Vian Mangal ([@vianmangal](https://github.com/vianmangal))
 
