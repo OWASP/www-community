@@ -151,3 +151,32 @@ The CVE Lite CLI HTML report already lists every finding with its dependency pat
 - Sonu Kapoor ([@sonukapoor](https://github.com/sonukapoor)), project leader
 - Vian Mangal ([@vianmangal](https://github.com/vianmangal))
 
+### OWASP CVE Lite CLI: Go modules support
+
+#### Explanation of Ideas
+
+[CVE Lite CLI](https://github.com/OWASP/cve-lite-cli) scans JavaScript, TypeScript and Python lockfiles for known vulnerabilities and prints the exact command that fixes each one. This project adds Go: reading `go.mod` and `go.sum` without building the project, matching every module version against OSV, and giving the same kind of exact fix advice (`go get module@version`, then `go mod tidy`) that the npm and Python paths give today. Background research: https://github.com/OWASP/cve-lite-cli/issues/1463
+
+![Preferred for "Large" GSoC 2027 project](https://img.shields.io/badge/large%20size%20(~350h)-preferred-green)
+![Possible for "Medium" GSoC 2027 project](https://img.shields.io/badge/medium%20size%20(~175h)-possible-yellow)
+![Difficulty: Medium](https://img.shields.io/badge/difficulty-medium-orange)
+
+#### Expected Results
+
+- A Go parser for `go.mod` and `go.sum` that builds the module graph, including indirect dependencies (edges resolved from each dependency's own `go.mod` via the module proxy, no build needed), `replace` and `exclude` directives, and multi-module repositories (`go.work`).
+- OSV matching for the Go ecosystem, with findings in the existing text, JSON, SARIF and HTML outputs.
+- Fix advice that names the direct dependency to upgrade when the vulnerable module is indirect, and respects `replace` directives.
+- `--fix` support for Go where it is safe, with tests on real-world fixture repositories, and documentation.
+
+#### Getting Started
+
+- Repository: https://github.com/OWASP/cve-lite-cli
+- Research issue: https://github.com/OWASP/cve-lite-cli/issues/1463
+- Read [CONTRIBUTING.md](https://github.com/OWASP/cve-lite-cli/blob/main/CONTRIBUTING.md) and get at least two pull requests merged before submitting a proposal.
+- Join `#project-cve-lite-cli` on [OWASP Slack](https://owasp.org/slack/invite).
+
+#### Mentors
+
+- Sonu Kapoor ([@sonukapoor](https://github.com/sonukapoor)), project leader
+- Vian Mangal ([@vianmangal](https://github.com/vianmangal))
+- Darshan Rajput ([@Darshan3690](https://github.com/Darshan3690))
