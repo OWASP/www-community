@@ -65,3 +65,40 @@ List confirmed mentors and their relevant contact or profile links.
 
 <!-- Add project ideas below this line -->
 
+### 🔹 OWASP BLT – GSoC 2027 Ideas / Projects
+
+OWASP Bug Logging Tool (BLT) is an open-source platform that helps security researchers and developers identify, report, and track website security issues. It provides a collaborative environment for improving website security and supporting the global security community.
+
+#### 💡 Project Ideas
+
+Project ideas and their descriptions will be added once finalized by the BLT team.
+
+#### ✅ Expected Results
+
+- We expect that any projects you choose to include in your proposal are fully completed.
+- Reach out to us on Slack to discuss the project scope, required changes, or if you have any other proposal.
+- Please submit your proposal on the BLT page in Markdown before converting it to PDF, so the team can review it and provide feedback.
+- Ensure contributions are functional, tested, maintainable, and follow good development practices.
+
+#### Getting Started
+
+- Explore the [BLT repository](https://git.owaspblt.org/BLT).
+- Check out our [BLT videos](https://blt.owasp.org/bltv/).
+
+#### 📌 Knowledge Prerequisites
+
+To contribute effectively, familiarity with one or more of the following is recommended:
+
+- **Back-End:** Python, Django, SQL.
+- **Front-End:** JavaScript, React, HTML, CSS.
+- **Mobile Development:** Flutter, Dart.
+- **Blockchain:** Blockchain development and smart contracts.
+- **AI/ML:** Machine learning and AI development.
+- **DevOps & Security:** API development, authentication, and application security.
+- **UI/UX:** Interface design and accessibility.
+
+#### 👥 Mentors
+
+- **Donnie** (@DonnieBLT on Slack)
+
+🎥 Check out our [BLT videos](https://blt.owasp.org/bltv/) to learn more about the project and its ecosystem.
