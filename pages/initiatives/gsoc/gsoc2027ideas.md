@@ -65,3 +65,29 @@ List confirmed mentors and their relevant contact or profile links.
 
 <!-- Add project ideas below this line -->
 
+### [OWASP Precogly](https://owasp.org/projects/precogly)
+
+#### Explanation of Ideas
+
+![Preferred for "Medium" GSoC 2027 project](https://img.shields.io/badge/medium%20size%20(~175h)-preferred-green)
+![Difficulty: Medium](https://img.shields.io/badge/difficulty-medium-orange)
+
+OWASP Precogly is an open-source threat modeling platform that aims to accelerate threat modeling with AI without losing the journey of understanding for humans. Its DFD editor needs to turn CycloneDX TM-BOM files into data flow diagrams that are easy for humans to read. This project involves applying and refining layout algorithms such as TALA, ELK and Dagre in Precogly's DFD editor. A stretch goal is real-time collaboration, so that several users (and AI agents) can work on the same DFD at once.
+
+#### Expected Results
+
+- Diagrams created from imported CycloneDX TM-BOM files are laid out automatically and are easy to read: zones and boundaries are respected, nodes don't overlap and flows are routed cleanly
+- Stretch goal: real-time collaboration on a DFD between humans and AI agents
+
+#### Getting Started
+
+- Install Precogly locally by following the [README](https://github.com/precogly/precogly)
+- Review the [documentation](https://precogly.github.io/precogly/)
+- Review the [open DFD Editor issues](https://github.com/precogly/precogly/issues?q=state%3Aopen%20label%3A%22DFD%20Editor%22), especially [#682](https://github.com/precogly/precogly/issues/682) and [#624](https://github.com/precogly/precogly/issues/624)
+- Say hello in [#project-precogly](https://owasp.slack.com/archives/C0C1HV90L5P) on OWASP Slack
+
+#### Mentors
+
+- [Alvin Kuruvilla](https://github.com/AlvinKuruvilla)
+- [Vikramaditya Narayan](https://github.com/vikram-s-narayan) or email vikramsnarayan@gmail.com
+
