@@ -39,3 +39,4 @@ product's own terms for what is available to open source projects.
   - Security tools built into DevOps/CI environments.
   - Secrets detection tools.
   - Automatic remediation tools.
+* [vciy](https://vciy.com) ([GitHub Action](https://github.com/VoxellInc/vciy-action), Apache-2.0) - Free keyless lockfile, Trivy/Grype, OpenVEX/CycloneDX, and upstream fix-commit verification against CISA KEV and multi-authority CVE ranges for open-source repositories.
