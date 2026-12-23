@@ -97,6 +97,8 @@ OWASP Precogly is an open-source threat modeling platform that aims to accelerat
 
 [CVE Lite CLI](https://github.com/OWASP/cve-lite-cli) is an OWASP Lab project that scans JavaScript, TypeScript and Python lockfiles for known vulnerabilities and prints the exact command that fixes each one. This project brings those results into the editor: a VS Code extension that runs the scanner, highlights vulnerable dependencies where they are declared in `package.json`, and offers the fix command right there, so developers see the problem while they are working instead of in a CI log later.
 
+The extension runs the CLI and reads its `--json` report rather than importing the scanner as a library. The package exposes no library API, and the JSON report is the stable interface the GitHub Action, the GitHub App and CI pipelines already rely on. This also lets the extension use whichever CLI version the project has installed and keeps scans out of the editor's own process.
+
 ![Preferred for "Large" GSoC 2027 project](https://img.shields.io/badge/large%20size%20(~350h)-preferred-green)
 ![Possible for "Medium" GSoC 2027 project](https://img.shields.io/badge/medium%20size%20(~175h)-possible-yellow)
 ![Difficulty: Medium](https://img.shields.io/badge/difficulty-medium-orange)
