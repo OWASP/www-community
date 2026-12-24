@@ -91,3 +91,23 @@ OWASP Precogly is an open-source threat modeling platform that aims to accelerat
 - [Alvin Kuruvilla](https://github.com/AlvinKuruvilla)
 - [Vikramaditya Narayan](https://github.com/vikram-s-narayan) or email vikramsnarayan@gmail.com
 
+
+### OWASP legacy2mcp
+
+#### Explanation of Ideas
+
+OWASP legacy2mcp scans existing codebases and connects legacy systems to AI agents through MCP. It supports 12 technologies: Python, JavaScript, TypeScript, Java, Kotlin, Scala, Elixir, Ruby, Perl, ColdFusion, Classic ASP and Oracle PL/SQL. This project adds a C#/.NET analyzer that finds entry points and flags read and write risk conservatively.
+
+#### Expected Results
+
+- A C# analyzer with ASP.NET entry point detection, conservative risk labels, regression tests and documentation
+
+#### Getting Started
+
+- Read the [README and CONTRIBUTING guide](https://github.com/OWASP/legacy2mcp)
+- Say hello in #project-legacy2mcp on OWASP Slack
+- You should know Python and the basics of C#/ASP.NET
+
+#### Mentors
+
+- Balaji Venkatasubramaniyar (balaji.venkatasubramaniyar@owasp.org)
