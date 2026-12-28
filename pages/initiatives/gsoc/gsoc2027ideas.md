@@ -122,7 +122,6 @@ Build a new Go-based vulnerable application from scratch for the OWASP Vulnerabl
 ##### Mentors
 
 - [Karan Preet Singh Sasan](https://github.com/preetkaran20)
-- [Viko Andri Bastian Manurung](https://www.linkedin.com/in/vikoabastian/) ([vianbas](https://github.com/vianbas))
 
 
 #### Standardizing and Extending Security Benchmarking Capabilities
