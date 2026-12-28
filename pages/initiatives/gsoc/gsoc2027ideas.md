@@ -200,5 +200,3 @@ Contributors should start by exploring small open-weight models and lightweight 
 ##### Mentors
 
 [Karan Preet Singh Sasan](https://github.com/preetkaran20)
-
-*Note: We expect to take on at most two of these three ideas, depending on proposals and mentor availability.*
