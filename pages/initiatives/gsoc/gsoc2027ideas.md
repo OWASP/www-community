@@ -121,7 +121,9 @@ Build a new Go-based vulnerable application from scratch for the OWASP Vulnerabl
 
 ##### Mentors
 
-[Karan Preet Singh Sasan](https://github.com/preetkaran20)
+- [Karan Preet Singh Sasan](https://github.com/preetkaran20)
+- [Viko Andri Bastian Manurung](https://www.linkedin.com/in/vikoabastian/) ([vianbas](https://github.com/vianbas))
+
 
 #### Standardizing and Extending Security Benchmarking Capabilities
 
@@ -156,47 +158,3 @@ Contributors should start by understanding the existing benchmark implementation
 - [Viko Andri Bastian Manurung](https://www.linkedin.com/in/vikoabastian/) ([vianbas](https://github.com/vianbas))
 - [Karan Preet Singh Sasan](https://github.com/preetkaran20)
 
-#### Intentionally Vulnerable Models and Model-Level Security Research
-
-##### Explanation of Ideas
-
-Develop intentionally vulnerable small language models to demonstrate and evaluate security weaknesses originating from training data, fine-tuning, and model artifacts. The initial focus will be on training-data memorization and PII leakage, using synthetic datasets and lightweight fine-tuning techniques. The resulting model variants and experiments will complement LLMForge by enabling reproducible evaluation of model-level vulnerabilities.
-
-![Preferred for "Medium" GSoC 2027 project](https://img.shields.io/badge/medium%20size%20(~175h)-preferred-green)
-
-![Difficulty: Medium](https://img.shields.io/badge/difficulty-medium-orange)
-
-##### Expected Results
-
-- A lightweight and reproducible pipeline for fine-tuning small open-weight language models.
-- Synthetic datasets containing fictional personal information and deliberately poisoned examples.
-- Clean and intentionally vulnerable model variants demonstrating PII memorization and training-data backdoors.
-- Evaluation scripts to measure PII extraction, memorization, and trigger-based backdoor behavior.
-- Comparative evaluation of clean and vulnerable models under different attack conditions.
-- Documentation covering experiment setup, hardware requirements, results, limitations, and possible mitigations.
-- Integration points for registering and evaluating model variants through LLMForge.
-
-##### Getting Started
-
-- [Project discussion](https://github.com/orgs/SasanLabs/discussions/1064)
-- [OWASP LLMForge](https://github.com/SasanLabs/LLMForge)
-- [Hugging Face Transformers](https://huggingface.co/docs/transformers/index)
-- [Hugging Face PEFT (LoRA and parameter-efficient fine-tuning)](https://huggingface.co/docs/peft/index)
-- [Hugging Face Datasets](https://huggingface.co/docs/datasets/index)
-- [PyTorch documentation](https://pytorch.org/docs/stable/index.html)
-
-**Hardware Requirements**
-
-The experiments should be designed to run on commonly available personal computers rather than requiring high-end hardware.
-
-- **RAM:** Target a maximum memory requirement of 16 GB for the core experiments.
-- **GPU:** GPU acceleration may be used where available, but the core experiments should be designed to work on resource-constrained systems. Contributors may use Apple Silicon or compatible NVIDIA GPUs.
-- **Storage:** Allow approximately 30–50 GB for model files, datasets, checkpoints, and experiment artifacts.
-
-Use small open-weight models, quantization, and parameter-efficient fine-tuning techniques such as LoRA/PEFT to keep resource requirements manageable. Training large foundation models from scratch and requiring high-end GPUs are out of scope.
-
-Contributors should start by exploring small open-weight models and lightweight fine-tuning techniques, then implement controlled experiments using synthetic data. The initial implementation should prioritize PII leakage and training-data backdoors; other model-level vulnerabilities can be explored as extensions.
-
-##### Mentors
-
-[Karan Preet Singh Sasan](https://github.com/preetkaran20)
