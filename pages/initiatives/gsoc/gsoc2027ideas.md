@@ -149,6 +149,8 @@ Standardize and extend the existing VulnerableApp security benchmarking capabili
 - [Project discussion and architectural questions](https://github.com/orgs/SasanLabs/discussions/1062)
 - [OWASP VulnerableApp](https://github.com/SasanLabs/VulnerableApp)
 - [OWASP LLMForge](https://github.com/SasanLabs/LLMForge)
+- [Existing benchmarks](https://github.com/SasanLabs/VulnerableApp/tree/master/benchmarks) and [AnalyticalEngine](https://github.com/SasanLabs/AnalyticalEngine), which turns their results into a dataset
+- Say hello in our [OWASP Slack channel](https://owasp.slack.com/archives/C010GGUT7M1)
 
 Contributors should start by understanding the existing benchmark implementation and its limitations, then work with mentors to prioritize the initial platform architecture and migration strategy.
 
