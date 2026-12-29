@@ -141,7 +141,7 @@ Standardize and extend the existing VulnerableApp security benchmarking capabili
 - Support for evaluating both vulnerable and secure scenarios, including false-positive measurement.
 - Centralized ground truth, vulnerability classification, and equivalence handling.
 - Improved endpoint discovery and scenario preparation, including authentication and session prerequisites.
-- Enhanced analytics and reporting for detection rates, false positives, vulnerability coverage, and execution time.
+- Reproducible runs that record the application, scanner, ruleset, and configuration versions, with analytics and reporting for detection rates, false positives, vulnerability coverage, and execution time.
 - An extensible architecture that can accommodate LLMForge and other security-testing applications.
 
 ##### Getting Started
