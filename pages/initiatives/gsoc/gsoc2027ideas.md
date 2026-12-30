@@ -95,9 +95,7 @@ OWASP Precogly is an open-source threat modeling platform that aims to accelerat
 
 #### Explanation of Ideas
 
-[CVE Lite CLI](https://github.com/OWASP/cve-lite-cli) is an OWASP Lab project that scans JavaScript, TypeScript and Python lockfiles for known vulnerabilities and prints the exact command that fixes each one. This project brings those results into the editor: a VS Code extension that runs the scanner, highlights vulnerable dependencies where they are declared in `package.json`, and offers the fix command right there, so developers see the problem while they are working instead of in a CI log later.
-
-The extension runs the CLI and reads its `--json` report rather than importing the scanner as a library. The package exposes no library API, and the JSON report is the stable interface the GitHub Action, the GitHub App and CI pipelines already rely on. This also lets the extension use whichever CLI version the project has installed and keeps scans out of the editor's own process.
+[CVE Lite CLI](https://github.com/OWASP/cve-lite-cli) is an OWASP Lab project that scans JavaScript, TypeScript and Python lockfiles for known vulnerabilities and prints the exact command that fixes each one. This project builds a VS Code extension that shows those findings in the editor, on the dependency that brings them in, with the fix command one click away.
 
 ![Preferred for "Large" GSoC 2027 project](https://img.shields.io/badge/large%20size%20(~350h)-preferred-green)
 ![Possible for "Medium" GSoC 2027 project](https://img.shields.io/badge/medium%20size%20(~175h)-possible-yellow)
@@ -105,18 +103,17 @@ The extension runs the CLI and reads its `--json` report rather than importing t
 
 #### Expected Results
 
-- An extension that runs the scanner on the open workspace, on demand and on save of a manifest or lockfile, using the CLI's JSON output.
-- Inline diagnostics on the affected dependency lines, with severity, advisory links and a quick action that copies or runs the suggested fix.
-- A panel listing all findings, including transitive ones and the parent package that brings each one in.
-- Support for multi-folder workspaces and monorepos, tests, and documentation.
-- A release published to the VS Code Marketplace.
+- An extension that runs the CLI on the open workspace, on demand and when a manifest or lockfile is saved, and reads its `--json` report. The JSON report is the stable interface the GitHub Action and GitHub App already use, so the extension needs no library API and runs whichever CLI version the project has installed.
+- Inline diagnostics with severity, advisory links and a quick action that copies or runs the suggested fix. A finding for a direct dependency appears on its line in `package.json`. A transitive finding, for a package not declared there, is mapped through the dependency paths in the JSON report: it appears on the line of the direct dependency that brings it in, and on the package's entry in the lockfile.
+- A findings panel with the full report, including every transitive finding and the path that brings it in.
+- Support for multi-folder workspaces and monorepos, tests, documentation, and a release on the VS Code Marketplace.
 
 #### Getting Started
 
 - Repository: https://github.com/OWASP/cve-lite-cli
 - Documentation: https://owasp.org/cve-lite-cli/
-- Read [CONTRIBUTING.md](https://github.com/OWASP/cve-lite-cli/blob/main/CONTRIBUTING.md) and get at least two pull requests merged before submitting a proposal.
 - Run `npx cve-lite-cli . --json` on a project of your own and study the output; it is the extension's data source.
+- **Project prerequisite** (set by CVE Lite CLI, not a general GSoC requirement): at least two merged pull requests to CVE Lite CLI before you submit a proposal. A qualifying pull request is linked to an issue and fixes a bug, adds a feature or tests, or improves the documentation; typo-only or formatting-only changes do not count. Start with issues labelled [good first issue](https://github.com/OWASP/cve-lite-cli/labels/good%20first%20issue), and open your pull requests early so there is time for review feedback before the deadline.
 - Join `#project-cve-lite-cli` on [OWASP Slack](https://owasp.org/slack/invite).
 
 #### Mentors
@@ -128,7 +125,7 @@ The extension runs the CLI and reads its `--json` report rather than importing t
 
 #### Explanation of Ideas
 
-The CVE Lite CLI HTML report already lists every finding with its dependency paths and the suggested fix. This project adds an interactive graph view, so a developer can see how a vulnerable package reaches the project, which parent packages bring it in, and which single upgrade clears the most findings.
+The CVE Lite CLI HTML report lists every finding with its dependency path and suggested fix. This project adds an interactive graph view, so a developer can see how a vulnerable package reaches the project and which single upgrade clears the most findings.
 
 ![Preferred for "Medium" GSoC 2027 project](https://img.shields.io/badge/medium%20size%20(~175h)-preferred-green)
 ![Difficulty: Medium](https://img.shields.io/badge/difficulty-medium-orange)
@@ -144,8 +141,8 @@ The CVE Lite CLI HTML report already lists every finding with its dependency pat
 
 - Repository: https://github.com/OWASP/cve-lite-cli
 - HTML report documentation: https://owasp.org/cve-lite-cli/docs/html-report
-- Background discussion: https://github.com/OWASP/cve-lite-cli/issues/236
-- Read [CONTRIBUTING.md](https://github.com/OWASP/cve-lite-cli/blob/main/CONTRIBUTING.md) and get at least two pull requests merged before submitting a proposal.
+- Status: [issue #236](https://github.com/OWASP/cve-lite-cli/issues/236) holds the design discussion for this view. No implementation has started; this project builds on that discussion rather than alongside other work.
+- **Project prerequisite** (set by CVE Lite CLI, not a general GSoC requirement): at least two merged pull requests to CVE Lite CLI before you submit a proposal. A qualifying pull request is linked to an issue and fixes a bug, adds a feature or tests, or improves the documentation; typo-only or formatting-only changes do not count. Start with issues labelled [good first issue](https://github.com/OWASP/cve-lite-cli/labels/good%20first%20issue), and open your pull requests early so there is time for review feedback before the deadline.
 - Join `#project-cve-lite-cli` on [OWASP Slack](https://owasp.org/slack/invite).
 
 #### Mentors
@@ -157,7 +154,7 @@ The CVE Lite CLI HTML report already lists every finding with its dependency pat
 
 #### Explanation of Ideas
 
-[CVE Lite CLI](https://github.com/OWASP/cve-lite-cli) scans JavaScript, TypeScript and Python lockfiles for known vulnerabilities and prints the exact command that fixes each one. This project adds Go: reading `go.mod` and `go.sum` without building the project, matching every module version against OSV, and giving the same kind of exact fix advice (`go get module@version`, then `go mod tidy`) that the npm and Python paths give today. Background research: https://github.com/OWASP/cve-lite-cli/issues/1463
+[CVE Lite CLI](https://github.com/OWASP/cve-lite-cli) scans JavaScript, TypeScript and Python lockfiles for known vulnerabilities and prints the exact command that fixes each one. This project adds Go: reading `go.mod` and `go.sum` without building the project, matching module versions against OSV, and giving the same exact fix advice (`go get module@version`, then `go mod tidy`). It builds on the research in [issue #1463](https://github.com/OWASP/cve-lite-cli/issues/1463).
 
 ![Preferred for "Large" GSoC 2027 project](https://img.shields.io/badge/large%20size%20(~350h)-preferred-green)
 ![Possible for "Medium" GSoC 2027 project](https://img.shields.io/badge/medium%20size%20(~175h)-possible-yellow)
@@ -165,16 +162,19 @@ The CVE Lite CLI HTML report already lists every finding with its dependency pat
 
 #### Expected Results
 
-- A Go parser for `go.mod` and `go.sum` that builds the module graph, including indirect dependencies (edges resolved from each dependency's own `go.mod` via the module proxy, no build needed), `replace` and `exclude` directives, and multi-module repositories (`go.work`).
-- OSV matching for the Go ecosystem, with findings in the existing text, JSON, SARIF and HTML outputs.
-- Fix advice that names the direct dependency to upgrade when the vulnerable module is indirect, and respects `replace` directives.
-- `--fix` support for Go where it is safe, with tests on real-world fixture repositories, and documentation.
+- A parser that builds the module graph from `go.mod` and `go.sum`, resolving indirect edges from each dependency's own `go.mod` through the module proxy (no build needed), and selecting versions the way Go does (Minimal Version Selection).
+- Correct version handling for pseudo-versions (`v0.0.0-20230101120000-abcdef123456`) and `+incompatible` versions, so they compare correctly against OSV ranges.
+- OSV queries using the exact, case-sensitive ecosystem name `Go`, with findings in the existing text, JSON, SARIF and HTML outputs.
+- `replace` and `exclude` directives and multi-module workspaces (`go.work`) handled, with a replaced module matched as its replacement.
+- Fix advice that names the direct dependency to upgrade when the vulnerable module is indirect, and `--fix` support where it is safe.
+- An honest limit on the standard library: repository files only state the minimum Go version (the `go` and `toolchain` lines), not the toolchain a binary was built with, so standard-library findings are reported as based on that declared version.
+- Tests on real-world fixture repositories, and documentation.
 
 #### Getting Started
 
 - Repository: https://github.com/OWASP/cve-lite-cli
 - Research issue: https://github.com/OWASP/cve-lite-cli/issues/1463
-- Read [CONTRIBUTING.md](https://github.com/OWASP/cve-lite-cli/blob/main/CONTRIBUTING.md) and get at least two pull requests merged before submitting a proposal.
+- **Project prerequisite** (set by CVE Lite CLI, not a general GSoC requirement): at least two merged pull requests to CVE Lite CLI before you submit a proposal. A qualifying pull request is linked to an issue and fixes a bug, adds a feature or tests, or improves the documentation; typo-only or formatting-only changes do not count. Start with issues labelled [good first issue](https://github.com/OWASP/cve-lite-cli/labels/good%20first%20issue), and open your pull requests early so there is time for review feedback before the deadline.
 - Join `#project-cve-lite-cli` on [OWASP Slack](https://owasp.org/slack/invite).
 
 #### Mentors
