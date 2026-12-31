@@ -168,5 +168,5 @@ Contributors should start by understanding the existing benchmark implementation
 ##### Mentors
 
 - [Viko Andri Bastian Manurung](https://github.com/vianbas)
-- [Karan Preet Singh Sasan](https://github.com/preetkaran20)
+- [Karan Preet Singh Sasan](https://github.com/preetkaran20) - Project Lead
 
