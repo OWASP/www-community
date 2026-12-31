@@ -134,6 +134,7 @@ The CVE Lite CLI HTML report lists every finding with its dependency path and su
 
 - A graph view in the self-contained HTML report (no server, no external network requests), built from the dependency data the scanner already collects.
 - Vulnerable packages and their paths highlighted, with filtering by severity and by direct or transitive dependency.
+- Keyboard and screen-reader support from the first version, so the graph is usable without a mouse.
 - Acceptable performance on large monorepos (several thousand packages), for example by collapsing unaffected branches.
 - Tests and documentation.
 
@@ -149,6 +150,7 @@ The CVE Lite CLI HTML report lists every finding with its dependency path and su
 
 - Sonu Kapoor ([@sonukapoor](https://github.com/sonukapoor)), project leader
 - Vian Mangal ([@vianmangal](https://github.com/vianmangal))
+- Muhammad Salman ([@SalmanDeveloperz](https://github.com/SalmanDeveloperz))
 
 ### OWASP CVE Lite CLI: Go modules support
 
