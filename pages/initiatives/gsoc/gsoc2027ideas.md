@@ -99,7 +99,7 @@ OWASP VulnerableApp is an open-source ecosystem of intentionally vulnerable appl
 
 ##### Explanation of Ideas
 
-Build a Go-based application integrated with the existing VulnerableApp ecosystem through the VulnerableApp-facade contracts, providing a LeetCode-style platform for executing arbitrary code and commands in disposable Linux environments. The platform will introduce progressively hardened execution levels, starting with a permissive environment within an isolated container and incrementally restricting filesystem access, process visibility and interaction, network connectivity, and resource consumption. Users will be able to experiment with these restrictions and understand how Linux security mechanisms such as namespaces, cgroups, seccomp, capabilities, and filesystem isolation enforce execution boundaries.
+Build a Go-based application integrated with the existing VulnerableApp ecosystem through the VulnerableApp-facade contracts, providing a LeetCode-style platform for executing arbitrary code and commands in disposable Linux container. The platform will introduce progressively hardened execution levels, starting with a permissive environment within an isolated container and incrementally restricting filesystem access, process visibility and interaction, network connectivity, and resource consumption. Users will be able to experiment with these restrictions and understand how Linux security mechanisms such as namespaces, cgroups, seccomp, capabilities, and filesystem isolation enforce execution boundaries.
 
 The project will also develop a reusable, configurable process-isolation engine that can eventually support safely executing untrusted code, security experiments, and agentic AI workloads within the OWASP VulnerableApp ecosystem, including LLMForge.
 
@@ -139,7 +139,7 @@ The project will also develop a reusable, configurable process-isolation engine 
 
 Standardize and extend the existing VulnerableApp security benchmarking capabilities into an independent, reusable platform that can evaluate multiple applications and security-testing tools. The project will improve SAST and DAST execution, support both vulnerable and secure scenarios to measure detection rates and false positives, centralize ground-truth classification, and improve benchmark discovery, execution, analytics, and reporting. The architecture should also support future integration with LLMForge and other security-testing applications without forcing them into traditional SAST/DAST workflows.
 
-**Tech stack:** Java (Benchmarking platform), Docker, Python (Scripting inGithub Actions), HTML, JavaScript and CSS.
+**Tech stack:** Java (Benchmarking platform), Docker, Python (Scripting in Github Actions), HTML, JavaScript and CSS.
 
 ![Preferred for "Large" GSoC 2027 project](https://img.shields.io/badge/large%20size%20(~350h)-preferred-green)
 
