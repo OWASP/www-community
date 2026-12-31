@@ -93,11 +93,17 @@ OWASP Precogly is an open-source threat modeling platform that aims to accelerat
 
 ### [OWASP VulnerableApp](https://owasp.org/projects/vulnerableapp)
 
+OWASP VulnerableApp is an open-source ecosystem of intentionally vulnerable applications designed for hands-on security learning, security-tool benchmarking, and security research. 
+
 #### Go-based Linux Security Labs and Process Isolation
 
 ##### Explanation of Ideas
 
-Build a new Go-based vulnerable application from scratch for the OWASP VulnerableApp ecosystem, following the existing VulnerableApp-facade contracts for integration. The application will provide hands-on, LeetCode-style Linux security challenges and implement its own execution and process-isolation engine using Linux primitives such as namespaces, cgroups, seccomp, capabilities, and filesystem isolation.
+Build a Go-based application integrated with the existing VulnerableApp ecosystem through the VulnerableApp-facade contracts, providing a LeetCode-style platform for executing arbitrary code and commands in disposable Linux environments. The platform will introduce progressively hardened execution levels, starting with a permissive environment within an isolated container and incrementally restricting filesystem access, process visibility and interaction, network connectivity, and resource consumption. Users will be able to experiment with these restrictions and understand how Linux security mechanisms such as namespaces, cgroups, seccomp, capabilities, and filesystem isolation enforce execution boundaries.
+
+The project will also develop a reusable, configurable process-isolation engine that can eventually support safely executing untrusted code, security experiments, and agentic AI workloads within the OWASP VulnerableApp ecosystem, including LLMForge.
+
+**Tech stack:** Go, Linux, Docker, Lua (Small tweaks in VulnerableApp Facade), HTML, JavaScript, and CSS.
 
 ![Preferred for "Large" GSoC 2027 project](https://img.shields.io/badge/large%20size%20(~350h)-preferred-green)
 
@@ -105,12 +111,14 @@ Build a new Go-based vulnerable application from scratch for the OWASP Vulnerabl
 
 ##### Expected Results
 
-- A new Go-based vulnerable application built from scratch.
-- Compatibility with the existing VulnerableApp-facade contracts.
-- A Go-based execution and process-isolation engine.
-- Practical Linux security challenges with automated tests.
+- A new Go-based application integrated into the OWASP VulnerableApp ecosystem and compatible with the existing VulnerableApp-facade contracts.
+- A code-execution environment supporting user-submitted code and commands in Linux environments.
+- Multiple progressively hardened security levels, each introducing specific isolation restrictions and demonstrating their impact on code execution.
+- A reusable process-isolation engine supporting configurable security policies using Linux namespaces, cgroups, seccomp, capabilities, and filesystem restrictions.
+- Isolation between users and execution workloads, including protection of host processes, filesystems, and system resources.
 - Resource limits, execution timeouts, process lifecycle management, and reliable cleanup.
-- Docker-based deployment and documentation.
+- Automated tests validating isolation boundaries and enforcement of security restrictions.
+- Docker-based deployment, integration documentation, and examples.
 
 ##### Getting Started
 
@@ -118,10 +126,11 @@ Build a new Go-based vulnerable application from scratch for the OWASP Vulnerabl
 - [OWASP VulnerableApp](https://github.com/SasanLabs/VulnerableApp)
 - [VulnerableApp-facade](https://github.com/SasanLabs/VulnerableApp-facade)
 - [Facade Schema](https://github.com/SasanLabs/facade-schema)
+- Say hello in our [OWASP Slack channel](https://owasp.slack.com/archives/C010GGUT7M1)
 
 ##### Mentors
 
-- [Karan Preet Singh Sasan](https://github.com/preetkaran20)
+- [Karan Preet Singh Sasan](https://github.com/preetkaran20) - Project Lead
 
 
 #### Standardizing and Extending Security Benchmarking Capabilities
@@ -130,19 +139,21 @@ Build a new Go-based vulnerable application from scratch for the OWASP Vulnerabl
 
 Standardize and extend the existing VulnerableApp security benchmarking capabilities into an independent, reusable platform that can evaluate multiple applications and security-testing tools. The project will improve SAST and DAST execution, support both vulnerable and secure scenarios to measure detection rates and false positives, centralize ground-truth classification, and improve benchmark discovery, execution, analytics, and reporting. The architecture should also support future integration with LLMForge and other security-testing applications without forcing them into traditional SAST/DAST workflows.
 
+**Tech stack:** Java (Benchmarking platform), Docker, Python (Scripting inGithub Actions), HTML, JavaScript and CSS.
+
 ![Preferred for "Large" GSoC 2027 project](https://img.shields.io/badge/large%20size%20(~350h)-preferred-green)
 
 ![Difficulty: Medium](https://img.shields.io/badge/difficulty-medium-orange)
 
 ##### Expected Results
 
-- An independent, extensible benchmarking repository with standardized benchmark and finding schemas.
-- Reusable execution and integration workflows for SAST and DAST tools across multiple applications.
-- Support for evaluating both vulnerable and secure scenarios, including false-positive measurement.
-- Centralized ground truth, vulnerability classification, and equivalence handling.
-- Improved endpoint discovery and scenario preparation, including authentication and session prerequisites.
-- Reproducible runs that record the application, scanner, ruleset, and configuration versions, with analytics and reporting for detection rates, false positives, vulnerability coverage, and execution time.
-- An extensible architecture that can accommodate LLMForge and other security-testing applications.
+- An independent, extensible benchmarking platform with standardized benchmark, ground-truth, and finding schemas.
+- Reusable execution and integration workflows for SAST and DAST tools across multiple applications, including LLMForge.
+- Improved endpoint discovery to expose benchmark metadata in greater depth and Scenario preparation that explicitly defines and handles step-by-step authentication and session prerequisites.
+- Support for evaluating both vulnerable and secure scenarios to measure detection rates alongside false positives.
+- Reproducible benchmark runs that capture application, scanner, ruleset, and configuration versions.
+- Stretch: Analytics and reporting views to track coverage, missed findings, false positives, and trends across versions, plus updated workflows using the new schema.
+- Stretch: Rewrite or migrate legacy benchmarking components into a unified, standalone service architecture.
 
 ##### Getting Started
 
