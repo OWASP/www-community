@@ -115,7 +115,7 @@ The project will also develop a reusable, configurable process-isolation engine 
 - A code-execution environment supporting user-submitted code and commands in Linux environments.
 - Multiple progressively hardened security levels, each introducing specific isolation restrictions and demonstrating their impact on code execution.
 - A reusable process-isolation engine supporting configurable security policies using Linux namespaces, cgroups, seccomp, capabilities, and filesystem restrictions.
-- Isolation between users and execution workloads, including protection of host processes, filesystems, and system resources.
+- Isolation between users and execution workloads, including protection of host processes, filesystems, system resources, and the other VulnerableApp containers.
 - Resource limits, execution timeouts, process lifecycle management, and reliable cleanup.
 - Automated tests validating isolation boundaries and enforcement of security restrictions.
 - Docker-based deployment, integration documentation, and examples.
