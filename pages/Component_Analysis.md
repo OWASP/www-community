@@ -3,7 +3,7 @@
 title: Component Analysis
 layout: col-sidebar
 author: Steve Springett
-contributors:
+contributors: ["Pavankumar Haveli"]
 tags: csrm, sca, scca, oss, sbom
 permalink: /Component_Analysis
 
@@ -77,7 +77,13 @@ public and commercial sources of vulnerability intelligence. Having a *known* vu
 vulnerability information be present in one of these sources. Simply being documented (i.e. social media post, defect 
 tracker, commit log, release notes, etc) classifies the vulnerability as being *known*.
 
-Component analysis will commonly identify known vulnerabilities from multiple sources of vulnerability intelligence.
+A distribution may [backport a security fix](https://www.debian.org/security/faq.en.html#version) without changing
+the upstream version number. For example, a distribution's advisory might list package version `1.4.2-4` as
+affected and `1.4.2-5` as fixed. A scanner that reports only `1.4.2` cannot distinguish the two builds.
+
+Check the full installed package version, including the revision, against the security advisory for that
+distribution and release. Record the package version and advisory with the finding. If the application bundles
+its own copy of the library, assess that copy separately.
 
 #### Component Type
 
